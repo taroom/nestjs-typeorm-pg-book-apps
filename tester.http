@@ -1,0 +1,39 @@
+###
+GET http://localhost:3000/book
+Accept: application/json
+
+###
+POST http://localhost:3000/book
+Accept: application/json
+Content-Type: application/json
+
+{
+    "title" : "Buku Hatimu",
+    "summary": "Ringkasan",
+    "author": "Agus Sutarom",
+    "genre": "Romansa",
+    "price": 2000,
+    "isActive": true
+}
+
+###
+GET http://localhost:3000/book/1
+Accept: application/json
+
+###
+PUT http://localhost:3000/book/1
+Accept: application/json
+Content-Type: application/json
+
+{
+    "title" : "Rentang Hati",
+    "summary": "Ringkasan",
+    "author": "Agus Sutarom",
+    "genre": "Romansa",
+    "price": 2000,
+    "isActive": true
+}
+
+###
+DELETE  http://localhost:3000/book/2
+Accept: application/json
